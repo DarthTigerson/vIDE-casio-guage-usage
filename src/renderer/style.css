@@ -78,6 +78,26 @@
   border-bottom: 5px solid currentColor;
 }
 .casio-face .forecast { margin-bottom: 3px; }
+
+/* vIDE sets data-theme on the document, including when following the OS. */
+[data-theme$="-dark"] .casio-face .lcd {
+  --alarm: #ff8b76;
+  color: #f3f5f2;
+  background: linear-gradient(170deg, #14171a, #060709 55%, #111316);
+  box-shadow: inset 0 2px 6px #000b;
+}
+[data-theme$="-dark"] .casio-face .reading + .reading {
+  border-color: #ffffff38;
+}
+[data-theme$="-dark"] .casio-face[data-lit=true] .lcd {
+  color: #ccfaff;
+  background: linear-gradient(#092431, #123848, #08212b);
+  text-shadow: 0 0 5px #7ceaff66;
+}
+[data-theme$="-dark"] .casio-face[data-lit=true] .amount svg {
+  filter: drop-shadow(0 0 3px #8dfaff80);
+}
+
 @container (max-width: 410px) {
   .casio-face .meter { flex-direction: column; gap: 3px; font-size: 10px; }
   .casio-face .amount { gap: 5px; font-size: 13px; }
