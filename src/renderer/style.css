@@ -19,6 +19,7 @@
 }
 .vapp-casio-gauge .casio-face .brand {
   display: flex;
+  box-sizing: border-box;
   width: 100%;
   height: 22px;
   padding: 0 4px;

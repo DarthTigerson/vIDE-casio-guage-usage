@@ -8,5 +8,9 @@
   "renderer": "renderer.js",
   "style": "style.css",
   "icon": "assets/icon.svg",
-  "contributes": {}
+  "contributes": {},
+  "screenshots": [
+    "assets/screenshot-1.png",
+    "assets/screenshot-2.png"
+  ]
 }
