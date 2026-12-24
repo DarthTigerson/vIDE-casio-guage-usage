@@ -4,7 +4,7 @@ An ABL-100WEG-inspired usage view for vIDE 0.3.7+. The renderer uses the host's 
 
 ## Local build
 
-Run `npm ci`, `npm test`, `npx tsc --noEmit` and `npm run build`. In a development build of vIDE, choose **Load app from folder…** and select `dist/`. Right-click the usage panel and select **View → Casio Gauge**. Click the header to toggle the backlight.
+Run `npm ci`, `npm test`, `npx tsc --noEmit` and `npm run build`. In a development build of vIDE, choose **Load app from folder…** and select `dist/`. Right-click the usage panel and select **View → Casio Gauge**.
 
 Run `npm run package` after building to create the installable ZIP in `release/`.
 
