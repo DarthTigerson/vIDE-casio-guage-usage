@@ -32,7 +32,6 @@
   letter-spacing: 1px;
 }
 .casio-face button:focus-visible { outline: 1px solid white; }
-.casio-face button b { font-size: 14px; letter-spacing: 0; font-weight: 900; }
 .casio-face .lcd {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
