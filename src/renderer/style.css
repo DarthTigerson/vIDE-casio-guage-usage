@@ -10,29 +10,25 @@
   color: #21251c;
   text-align: center;
 }
-.casio-face .bezel {
+.vapp-casio-gauge .casio-face .bezel {
   background: #201b16;
   border: 3px solid #201b16;
   border-radius: 10px;
   box-shadow: inset 0 0 0 1px var(--gold), 0 0 0 1px #704416;
   padding: 0 5px 5px;
 }
-.casio-face button {
-  cursor: pointer;
+.vapp-casio-gauge .casio-face .brand {
   display: flex;
   width: 100%;
   height: 22px;
   padding: 0 4px;
   align-items: center;
   justify-content: space-between;
-  background: transparent;
-  border: none;
   color: var(--gold);
   font: 700 10px Arial, sans-serif;
   letter-spacing: 1px;
 }
-.casio-face button:focus-visible { outline: 1px solid white; }
-.casio-face .lcd {
+.vapp-casio-gauge .casio-face .lcd {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   border: 1px solid var(--gold);
@@ -41,35 +37,31 @@
   padding: 6px 0;
   letter-spacing: .4px;
 }
-.casio-face[data-lit=true] .lcd {
-  color: #122c30;
-  background: linear-gradient(#78dfed, #bbfff1, #69d9eb);
-}
-.casio-face .reading { padding: 0 14px; white-space: nowrap; }
-.casio-face .reading + .reading { border-left: 1px solid #21251c55; }
-.casio-face .meter {
+.vapp-casio-gauge .casio-face .reading { padding: 0 14px; white-space: nowrap; }
+.vapp-casio-gauge .casio-face .reading + .reading { border-left: 1px solid #21251c55; }
+.vapp-casio-gauge .casio-face .meter {
   display: flex;
   align-items: center;
   justify-content: space-between;
   text-transform: uppercase;
   font-size: 11px;
 }
-.casio-face .amount {
+.vapp-casio-gauge .casio-face .amount {
   display: flex;
   align-items: end;
   gap: 9px;
   font-size: 16px;
   line-height: 1;
 }
-.casio-face .amount svg { height: 51px; width: 66px; fill: currentColor; }
-.casio-face .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.casio-face [data-warning=true] :is(.amount, .forecast, .used) { color: var(--alarm); }
-.casio-face .track { position: relative; margin: 11px 0 9px; }
-.casio-face .blocks { display: flex; gap: 1.5px; height: 11px; }
-.casio-face .blocks i { flex: 1; background: currentColor; }
-.casio-face .projected { opacity: .4; }
-.casio-face .empty { opacity: .12; }
-.casio-face .elapsed {
+.vapp-casio-gauge .casio-face .amount svg { height: 51px; width: 66px; fill: currentColor; }
+.vapp-casio-gauge .casio-face .spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.vapp-casio-gauge .casio-face [data-warning=true] :is(.amount, .forecast, .used) { color: var(--alarm); }
+.vapp-casio-gauge .casio-face .track { position: relative; margin: 11px 0 9px; }
+.vapp-casio-gauge .casio-face .blocks { display: flex; gap: 1.5px; height: 11px; }
+.vapp-casio-gauge .casio-face .blocks i { flex: 1; background: currentColor; }
+.vapp-casio-gauge .casio-face .projected { opacity: .4; }
+.vapp-casio-gauge .casio-face .empty { opacity: .12; }
+.vapp-casio-gauge .casio-face .elapsed {
   position: absolute;
   top: 12px;
   margin-left: -4px;
@@ -77,31 +69,23 @@
   border-top: 0;
   border-bottom: 5px solid currentColor;
 }
-.casio-face .forecast { margin-bottom: 3px; }
+.vapp-casio-gauge .casio-face .forecast { margin-bottom: 3px; }
 
 /* vIDE sets data-theme on the document, including when following the OS. */
-[data-theme$="-dark"] .casio-face .lcd {
+[data-theme$="-dark"] .vapp-casio-gauge .casio-face .lcd {
   --alarm: #ff8b76;
   color: #f3f5f2;
   background: linear-gradient(170deg, #14171a, #060709 55%, #111316);
   box-shadow: inset 0 2px 6px #000b;
 }
-[data-theme$="-dark"] .casio-face .reading + .reading {
+[data-theme$="-dark"] .vapp-casio-gauge .casio-face .reading + .reading {
   border-color: #ffffff38;
-}
-[data-theme$="-dark"] .casio-face[data-lit=true] .lcd {
-  color: #ccfaff;
-  background: linear-gradient(#092431, #123848, #08212b);
-  text-shadow: 0 0 5px #7ceaff66;
-}
-[data-theme$="-dark"] .casio-face[data-lit=true] .amount svg {
-  filter: drop-shadow(0 0 3px #8dfaff80);
 }
 
 @container (max-width: 410px) {
-  .casio-face .meter { flex-direction: column; gap: 3px; font-size: 10px; }
-  .casio-face .amount { gap: 5px; font-size: 13px; }
-  .casio-face .amount svg { height: 48px; width: 62px; }
-  .casio-face .reading { font-size: min(10px, 3.8cqw); padding: 0 2.5cqw; }
-  .casio-face .track { margin-top: 6px; }
+  .vapp-casio-gauge .casio-face .meter { flex-direction: column; gap: 3px; font-size: 10px; }
+  .vapp-casio-gauge .casio-face .amount { gap: 5px; font-size: 13px; }
+  .vapp-casio-gauge .casio-face .amount svg { height: 48px; width: 62px; }
+  .vapp-casio-gauge .casio-face .reading { font-size: min(10px, 3.8cqw); padding: 0 2.5cqw; }
+  .vapp-casio-gauge .casio-face .track { margin-top: 6px; }
 }

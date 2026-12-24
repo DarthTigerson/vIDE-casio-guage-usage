@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
-import { cleanup, fireEvent, render, screen } from '@testing-library/react'
+import { cleanup, render, screen } from '@testing-library/react'
 import type { UsageWindow, VideRendererApi } from '../../vide'
 import { CasioGauge } from '../CasioGauge'
 import { activate, deactivate } from '../index'
@@ -40,15 +40,10 @@ it('uses host pace, elapsed time and both countdowns', () => {
   expect(reading.querySelector<HTMLElement>('.elapsed')?.style.left).toBe('43%')
 })
 
-it('keeps the light on across clock updates and switches it off', () => {
+it('keeps rendering across clock updates', () => {
   const { rerender } = render(<CasioGauge session={session} week={week} now={0} />)
-  const button = screen.getByRole('button', { name: 'LCD backlight' })
-  fireEvent.click(button)
   rerender(<CasioGauge session={session} week={week} now={60000} />)
   expect(screen.getByText('RESET 2H 49M')).toBeTruthy()
-  expect(button.getAttribute('aria-pressed')).toBe('true')
-  fireEvent.click(button)
-  expect(button.getAttribute('aria-pressed')).toBe('false')
 })
 
 it('distinguishes projected exhaustion from a reached limit', () => {
